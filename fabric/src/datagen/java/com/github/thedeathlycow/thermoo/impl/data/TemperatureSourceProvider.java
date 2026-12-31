@@ -69,8 +69,8 @@ public class TemperatureSourceProvider extends FabricDynamicRegistryProvider {
                 TemperatureSources.ENVIRONMENT,
                 TemperatureSource.builder(Component.translatable("thermoo.temperature_source.environment"))
                         .withReduction(RandomlyDodgeReduction.create(
-                                ThermooAttributes.FROST_RESISTANCE,
-                                ThermooAttributes.HEAT_RESISTANCE
+                                ThermooAttributes.ENVIRONMENT_FROST_RESISTANCE,
+                                ThermooAttributes.ENVIRONMENT_HEAT_RESISTANCE
                         ))
                         .build()
         );

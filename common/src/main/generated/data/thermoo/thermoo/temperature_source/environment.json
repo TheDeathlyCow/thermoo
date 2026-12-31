@@ -4,7 +4,7 @@
   },
   "reduction": {
     "type": "thermoo:randomly_dodge",
-    "cold_resistance_attribute": "thermoo:frost_resistance",
-    "heat_resistance_attribute": "thermoo:heat_resistance"
+    "cold_resistance_attribute": "thermoo:environment_frost_resistance",
+    "heat_resistance_attribute": "thermoo:environment_heat_resistance"
   }
 }
